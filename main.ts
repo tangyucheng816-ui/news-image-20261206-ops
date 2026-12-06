@@ -1,25 +1,34 @@
 // This entry: "THE WORLD" — a newspaper front page summing up Sunday
-// 6 December 2026 world news in a single image, for make.fun's
-// "Today's News in One Image" bounty (u-nenkmaulana98-ops-today-s-news-in-
-// one-image-sum-up-b7b495f1, $5 in USDC, entries close 6 Dec 15:35 UTC).
+// 6 December 2026 world news in a single image, EVENING EDITION, for
+// make.fun's "Today's News in One Image" bounty (u-nenkmaulana98-ops-today-
+// s-news-in-one-image-sum-up-b7b495f1, $5 in USDC, entries close 6 Dec
+// 15:35 UTC). Rebuilt fresh in this evening session from the morning
+// edition: same lead, updated with the day's developments.
 // Lead: UKRAINE HITS RUSSIAN MISSILE-FUEL PLANT — Ukrainian missiles and
 // drones struck the sanctioned Redkino Experimental Plant in Tver Oblast
 // overnight on 6 December (Kyiv Independent), at least 10 explosions; the
-// plant makes Decilin-M fuel for Kh-55/Kh-101 cruise missiles.
+// plant makes Decilin-M fuel for Kh-55/Kh-101 cruise missiles. Tver's
+// governor said the fire was put out and no one was hurt (Reuters);
+// Russia said its defences downed 417 drones across 13 regions.
 // Stories on the page, all dated 6 December 2026:
-//   - Gaza braces for a new storm (TRT World): 103,630 tents flooded or
-//     damaged since early November, 220,000+ displaced affected; another
-//     storm due Sunday-Monday, winds up to 60 km/h
-//   - Gambia counts the marbles (AP / Al Jazeera): results due tonight
-//     after Saturday's vote; 1,146,474 registered; Barrow seeks a 3rd term
+//   - Israel kills Hamas military chief (AP / Reuters / Al Jazeera):
+//     Nafez Sabih, fifth chief of the wing since October 2023, killed in
+//     a pre-dawn Gaza City strike; six dead including two children
+//   - Barrow leads as Gambia counts (3News / Seneweb): 21 of 53
+//     constituencies declared, Barrow 110,759 votes (55.6%) to Darboe's
+//     55,547; final result expected tonight after Saturday's marble vote
+//   - Five tankers ablaze in Hormuz (Gulf News / Times of Israel):
+//     IRGC says five tankers hit by explosions and fire; UKMTO confirms
+//     vessels struck off Fujairah; the claims are unverified
+//   - Gaza braces for a new storm (Anadolu / Al Quds): Civil Defence
+//     took 3,537 distress calls since Wednesday; 12 camps fully flooded
+//     Friday night; another storm due Sunday-Monday, winds up to 60 km/h
 //   - Wall Street goes 23/5 (Nasdaq / Fast Company): US stocks trade
 //     23 hours a day from 9pm ET tonight
-//   - CIA chief: no Iran deal needed (TASS): Iran to lose all oil income
-//     by year's end, first time in 47 years; blockade, inflation near 100%
-//   - Eisenkot faces Sunday deadline (Al Jazeera): must tell Israel's
-//     president by midnight if he has a government; bloc holds 48 of 120
-//   - Mangione: "I'm not a hero" (SCMP): accused of killing a US
-//     health-insurance chief, apologises for the killing
+//   - Eisenkot: "I have a government" (Al Jazeera / Times of Israel):
+//     six lawmakers defect to Yashar, level with Likud on 27 seats;
+//     Eisenkot expected to tell President Herzog tonight he has formed
+//     a government, without seeking an extension
 // Clearly labelled background, Saturday 5 December: Hasan executed by
 // firing squad (first US military execution since 1961); Reko Diq rescue
 // ends, 8 dead; Iran claims it seized a US Corsair drone boat (unverified).
